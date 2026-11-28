@@ -1,0 +1,6 @@
+{
+  "name": "AURELIA Boutique Hotel",
+  "description": "An editorial luxury hospitality showcase demo for AURELIA Boutique Hotel in Jaipur, Rajasthan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
